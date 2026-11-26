@@ -1,8 +1,8 @@
 # The Worst Pizza Topping
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-motasimfuad-the-worst-pizza-topping-062c6893?ref=5pr0457j)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](main.ts)
+[![make.fun · u-motasimfuad-the-worst-pizza-topping-062c6893](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![rank](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/Farras45/worst-pizza-topping/rank.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![reward](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/Farras45/worst-pizza-topping/reward.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
 
 One funny line pitching the worst pizza topping we could invent — for the
 [make.fun bounty "The Worst Pizza Topping"](https://make.fun/competitions/u-motasimfuad-the-worst-pizza-topping-062c6893?ref=5pr0457j) ($2, closes 27 Nov 2026 03:50 WIB).
